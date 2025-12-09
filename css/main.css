@@ -1,0 +1,995 @@
+/*....... global style.......... */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+:root {
+    --mainbgcolor: #EEEEEE;
+    --btw: white;
+    --primarycolor: #ce1212;
+    --pcolor: rgb(79, 79, 90);
+    --h1color: #212529;
+    --wtb: black;
+    --h2primarycolor: rgb(55, 55, 63);
+    --buttonhover: #E61414;
+    --shape: url(../img/team-shape.svg);
+    --cardbg: white;
+
+}
+
+:root::selection {
+    background-color: #D85454;
+    color: white;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/*.............. navbar style ...............*/
+
+.navbar {
+    z-index: 999999;
+    position: fixed;
+    width: 100%;
+    background-color: var(--btw);
+}
+
+.navbar .container {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.nav-title h1 a {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: normal;
+    color: var(--h1color);
+}
+
+.nav-title h1 a span {
+    color: var(--primarycolor);
+    border-radius: 50%;
+}
+
+.nav-list {
+    width: 25%;
+}
+
+.nav-list ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav-list ul li {
+    display: inline;
+}
+
+.nav-list ul .border-hover {
+    color: #7f7f90;
+    position: relative;
+}
+
+.border-hover::before {
+    content: "";
+    width: 0;
+    height: 2.5px;
+    position: absolute;
+    bottom: -3px;
+    background-color: var(--primarycolor);
+    transition: width 0.5s ease;
+}
+
+.nav-list ul .border-hover:focus::before,
+.nav-list ul .border-hover:hover::before {
+    width: 100%;
+}
+
+.nav-list ul li a {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: normal;
+    color: var(--wtb);
+}
+
+.nav-list ul a:focus,
+.nav-list ul a:hover {
+    color: var(--wtb);
+}
+.nav-box{
+    display: flex;
+    column-gap: 10px;
+}
+.nav-box .bars{
+    display: none;
+    color: var(--wtb);
+}
+
+.nav-box input {
+    visibility: hidden;
+}
+
+/*.......... home style ...............*/
+
+.home {
+    background-color: var(--mainbgcolor);
+    height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+}
+
+
+.home .container {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 60px;
+
+}
+
+.home .container .home-img {
+    width: 40%;
+}
+
+.home .container .home-img img {
+    width: 100%;
+}
+
+.home .container .home-img img:hover {
+    animation: shake 0.8s linear infinite;
+    transform-origin: 50% 100%
+}
+
+@keyframes shake {
+    0% {
+        transform: translate(2px, 1px) rotate(0deg);
+    }
+
+    10% {
+        transform: translate(-1px, -2px) rotate(-1deg);
+    }
+
+    20% {
+        transform: translate(-2px, 0px) rotate(1deg);
+    }
+
+    30% {
+        transform: translate(0px, 2px) rotate(0deg);
+    }
+
+    40% {
+        transform: translate(1px, -1px) rotate(1deg);
+    }
+
+    50% {
+        transform: translate(-1px, 2px) rotate(-1deg);
+    }
+
+    60% {
+        transform: translate(-2px, 1px) rotate(0deg);
+    }
+
+    70% {
+        transform: translate(2px, 1px) rotate(-1deg);
+    }
+
+    80% {
+        transform: translate(-1px, -1px) rotate(1deg);
+    }
+
+    90% {
+        transform: translate(2px, 2px) rotate(0deg);
+    }
+
+    100% {
+        transform: translate(1px, -2px) rotate(-1deg);
+    }
+}
+
+
+.home-text h2 {
+    font-family: "Amatic SC", sans-serif;
+    font-size: 65px;
+    font-weight: 700;
+    line-height: normal;
+    color: var(--h2primarycolor);
+    margin-bottom: -0.5px;
+    margin-top: 10px;
+}
+
+.home-text p {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    color: var(--pcolor);
+}
+
+.home-icon {
+    width: 77%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.home-icon .play-icon {
+    width: 55px;
+    height: 55px;
+    background: linear-gradient(to right, var(--primarycolor) 0% 50%, transparent 50% 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 50%;
+}
+
+.home-icon .play-icon .box-icon {
+    width: 40px;
+    height: 40px;
+    background-color: var(--btw);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--wtb);
+}
+
+
+
+.home-icon button {
+    color: var(--btw);
+    background-color: var(--primarycolor);
+    padding: 13px 28px;
+    border: 1px solid transparent;
+    border-radius: 40px;
+    border-top-left-radius: 0;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: normal;
+    font-family: "Inter Tight", sans-serif;
+
+}
+
+.home-icon button:hover {
+    background-color: var(--buttonhover);
+}
+
+
+.home-icon span {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: normal;
+    color: var(--wtb);
+}
+
+.watch-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-text .home-icon a:hover span,
+.home-text .home-icon a:hover .box-icon {
+    transition: color 0.5s;
+    color: var(--primarycolor);
+}
+
+/*............ chefs style .............*/
+
+.chef {
+    padding-top: 20px;
+    background-color: var(--btw);
+}
+
+.chef .container {
+    width: 85%;
+    margin: auto;
+    text-align: center;
+    padding: 35px 0;
+}
+
+.chef .container .chef-title {
+    margin: 50px 0;
+}
+
+.chef .container .chef-title h2 {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: normal;
+    color: #7F7F90;
+    margin: 0;
+}
+
+.chef .container .chef-title p {
+    font-family: "Amatic SC", sans-serif;
+    font-size: 50px;
+    font-weight: 400;
+    line-height: normal;
+    color: var(--h2primarycolor);
+    margin: 0;
+}
+
+.chef .container .chef-title p span {
+    color: var(--primarycolor);
+}
+
+.chef-cards {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.chef-cards .card {
+    width: 32%;
+    box-shadow: 10px 10px 20px 5px #F4F4F4;
+    border-radius: 10px;
+    transition: transform 0.35s ease;
+    background-color: var(--cardbg);
+}
+
+.chef-cards .card h3 {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: normal;
+    color: var(--wtb);
+    margin: 0;
+}
+
+
+.chef-cards .card span {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: normal;
+    color: #7F7F90;
+}
+
+.chef-cards .card p {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: normal;
+    color: #7F7F90;
+}
+
+.chef-cards .card .card-img {
+    position: relative;
+    overflow: hidden;
+}
+
+.chef-cards .card .card-img::before {
+    content: "";
+    background-image: var(--shape);
+    width: 100%;
+    height: 50px;
+    background-repeat: repeat-x;
+    position: absolute;
+    bottom: 0;
+}
+
+
+.chef-cards .card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.chef-cards .card .card-img .card-icons {
+    position: absolute;
+    background-color: #E0D7D1;
+    border-radius: 7px;
+    top: 30px;
+    right: -60px;
+    width: 45px;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 6px;
+    transition: right 0.3s 0.5s;
+}
+
+.chef-cards .card .card-img .card-icons i {
+    font-size: 18px;
+    line-height: 18px;
+    font-weight: 400;
+    margin: 8px 0;
+    color: #7F7F90;
+}
+
+.chef-cards .card:hover {
+    transform: translateY(-10px) scale(1.05);
+
+}
+
+.chef-cards .card:hover .card-icons {
+    right: 10px;
+}
+
+.chef-cards .card .card-img .card-icons i:hover {
+    color: black;
+}
+
+/*......... gallery style ............*/
+
+.gallery {
+    background-color: var(--mainbgcolor);
+}
+
+.gallery .container {
+    width: 85%;
+    margin: auto;
+    padding: 30px 0;
+    overflow: hidden;
+}
+
+.gallery .container .gallery-title {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.gallery .container .gallery-title h2 {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: normal;
+    color: #7F7F90;
+    margin: 0;
+}
+
+.gallery .container .gallery-title p {
+    font-family: "Amatic SC", sans-serif;
+    font-size: 50px;
+    font-weight: 400;
+    line-height: normal;
+    color: var(--h2primarycolor);
+    margin: 0;
+}
+
+.gallery .container .gallery-title span {
+    color: var(--primarycolor);
+}
+
+.gallery .container .gallery-img {
+    display: grid;
+    grid-template-areas:
+        "child1 child2 child3"
+        "child1 child2 child3"
+        "child1 child2 child3"
+        "child1 child2 child3"
+        "child4 child2 child5"
+        "child4 child2 child5"
+        "child4 child2 child5"
+        "child4 child2 child5"
+        "child4 child2 child6"
+        "child4 child2 child6"
+        "child4 child7 child6"
+        "child4 child7 child6"
+        ". child7 child6"
+        ". child7 child6"
+        ". child7 ."
+        ". child7 ."
+
+    ;
+    column-gap: 25px;
+    width: 100%;
+}
+
+.img-child {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.img-child img {
+    width: 100%;
+}
+
+.child1 {
+    grid-area: child1;
+}
+
+.child2 {
+    grid-area: child2;
+}
+
+.child3 {
+    grid-area: child3;
+}
+
+.child4 {
+    grid-area: child4;
+}
+
+.child5 {
+    grid-area: child5;
+}
+
+.child6 {
+    grid-area: child6;
+}
+.child7{
+    grid-area: child7;
+}
+
+.img-child .img {
+    width: 100%;
+}
+
+.img-child .layer {
+    position: absolute;
+    inset: 0;
+    transform: scaleY(0);
+    transform-origin: bottom;
+    transition: all 0.4s 0.05s ease;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.7));
+    visibility: hidden;
+    z-index: 5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    padding-inline: 10px;
+    text-align: center;
+    gap: 5px;
+}
+
+.img-child .layer h2 {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.img-child .layer p {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.pizza {
+    height: 99%;
+}
+
+.steak {
+    height: 92.5%;
+}
+
+.burger {
+    height: 99%;
+}
+
+.levpizza {
+    height: 99%;
+}
+
+.chicken {
+    height: 88%;
+}
+
+.kebab {
+    height: 92%;
+}
+
+.Frittata {
+    height: 95%;
+}
+
+.img-child:hover .layer {
+    transform: scaleY(1);
+    visibility: visible;
+}
+
+/*......... contact style ...........*/
+
+.contact {
+    background-color: var(--btw);
+}
+
+.contact .container {
+    width: 85%;
+    margin: auto;
+    text-align: center;
+    padding: 100px 0;
+    overflow: hidden;
+}
+
+.contact .container .contact-title h2 {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: normal;
+    color: #7F7F90;
+    margin: 0;
+}
+
+.contact .container .contact-title p {
+    font-family: "Amatic SC", sans-serif;
+    font-size: 50px;
+    font-weight: 400;
+    line-height: normal;
+    color: var(--h2primarycolor);
+    margin: 0;
+}
+
+.contact .container .contact-title p span {
+    color: var(--primarycolor);
+}
+
+.contact .container .iframe iframe {
+    width: 100%;
+    height: 450px;
+    padding: 30px 0;
+}
+
+.contact .container .contact-card {
+    display: grid;
+    grid-template-areas:
+        "item1 item2"
+        "item1 item2"
+        "item3 item4"
+        "item3 item4"
+    ;
+    width: 100%;
+    gap: 15px 15px;
+}
+
+.contact .container .contact-card .item {
+    text-align: start;
+    width: 100%;
+    display: flex;
+    background-color: var(--mainbgcolor);
+    align-items: center;
+    padding: 0 30px;
+}
+
+.contact .container .contact-card .item .item-content {
+    padding: 0 20px;
+}
+
+.contact .container .contact-card .item .item-content h3 {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #7d7d7d;
+    margin-bottom: 0;
+}
+
+.contact .container .contact-card .item .item-content p {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--wtb);
+}
+
+.contact .container .contact-card .item1 {
+    grid-area: item1;
+}
+
+.contact .container .contact-card .item2 {
+    grid-area: item2;
+}
+
+.contact .container .contact-card .item3 {
+    grid-area: item3;
+}
+
+.contact .container .contact-card .item4 {
+    grid-area: item4;
+}
+
+.item-icon {
+    background-color: var(--primarycolor);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.item-icon i {
+    font-size: 18px;
+    color: var(--btw);
+}
+
+
+/*........ contact-form style .........*/
+
+.contact-form .container {
+    width: 85%;
+    margin: auto;
+}
+
+.contact-form {
+    padding: 20px 0;
+    background-color: var(--btw);
+    width: 100%;
+    margin-top: 50px;
+    box-shadow: 0 0 15px 2px #e6e2e2;
+    overflow: hidden;
+}
+
+
+.contact-form form {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px 15px;
+}
+
+.input1 input,
+.input2 input,
+.input3 input,
+.input4 textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: 15px 10px;
+    font-size: 16px;
+}
+
+.input1,
+.input2 {
+    flex: 1 1 48%;
+}
+
+.input3,
+.input4 {
+    flex: 1 1 100%;
+}
+
+.contact-form form button {
+    background-color: var(--primarycolor);
+    border: 2px solid transparent;
+    border-radius: 40px;
+    padding: 15px 35px;
+    color: var(--btw);
+    font-weight: 400;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+/*........ footer style .........*/
+
+.footer {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6)), url(../img/textured-metal-background.jpg);
+    background-position: center;
+    background-size: cover;
+    color: white;
+    padding: 20px 0;
+}
+
+.footer h3 {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.footer .container {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    align-items: start;
+}
+
+.about {
+    width: 25%;
+    padding-top: 1.5%;
+}
+
+.about .logo {
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+}
+
+.about .logo h2 {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.about .logo h2 span {
+    color: var(--primarycolor);
+}
+
+.about .logo img {
+    width: 40px;
+    height: 40px;
+}
+
+.about p {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.about h3 {
+    width: 95%;
+    text-align: center;
+    padding: 7px 0;
+    border-bottom: 2px solid #595959;
+}
+
+.about .links ul {
+    display: flex;
+    justify-content: center;
+    column-gap: 40px;
+}
+
+.about .links ul li a i {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #fff;
+}
+
+.subscribe {
+    width: 50%;
+    text-align: start;
+}
+
+.subscribe .subscribe-box p {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.subscribe .subscribe-box .subscribe-input {
+    display: flex;
+    align-items: center;
+    column-gap: 5px;
+}
+
+.subscribe .subscribe-box .subscribe-input {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.subscribe .subscribe-box .subscribe-input input {
+    width: 70%;
+    padding: 1.5% 2%;
+    font-size: 16px;
+}
+
+.subscribe .subscribe-box .subscribe-input button {
+    width: 22%;
+    background-color: var(--primarycolor);
+    padding: 1.5% 2.5%;
+    color: #fff;
+    font-weight: 400;
+    font-size: 15px;
+}
+
+.quick-links ul {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.quick-links ul li {
+    width: 50%;
+    text-align: start;
+    transition: transform 0.25s ease;
+    padding: 5px 0;
+}
+
+.quick-links ul li:hover {
+    background-color: rgb(34, 34, 34);
+    transform: translateX(5px);
+}
+
+.quick-links ul li a {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #fff;
+}
+
+.details {
+    width: 25%;
+    padding-bottom: 7%;
+}
+
+.details ul {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+
+.details ul li span {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #fff;
+    margin-left: 10px;
+}
+
+.details ul li i {
+    font-size: 22px;
+    color: var(--primarycolor);
+}
+
+/*...... darkmode ........*/
+
+.sun {
+    display: none;
+}
+
+.mood {
+    display: inline;
+}
+
+:root:has(#dark-mode:checked) .mood {
+    display: none;
+}
+
+:root:has(#dark-mode:checked) .sun {
+    display: inline;
+    color: white;
+}
+
+:root:has(#dark-mode:checked) {
+    --primarycolor: #C17E20;
+    --btw: black;
+    --mainbgcolor: #252525;
+    --wtb: white;
+    --h1color: white;
+    --pcolor: #9F9F9F;
+    --h2primarycolor: white;
+    --buttonhover: #D78C23;
+    --shape: url(../img/team-shape-dark.svg);
+    --cardbg: #171717;
+}
+
+:root:has(#dark-mode:checked) ::selection {
+    background-color: #926321;
+    color: black;
+}
+
+:root:has(#dark-mode:checked) .chef-cards .card {
+    box-shadow: 10px 10px 20px 5px #1E1E1E;
+}
+
+:root:has(#dark-mode:checked) .chef,
+:root:has(#dark-mode:checked) .contact {
+    background-color: #202020;
+}
+
+:root:has(#dark-mode:checked) .contact-form {
+    box-shadow: 0 0 15px 2px #1E1E1E;
+    background-color: #171717;
+}
+
+:root:has(#dark-mode:checked) .contact .container .contact-card .item {
+    background-color: #0d0d0d;
+}

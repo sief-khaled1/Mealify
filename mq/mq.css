@@ -1,0 +1,279 @@
+/* navbar media */
+@media screen and (max-width:1200px) {
+    .nav-list {
+        display: none;
+    }
+
+    .nav-box .bars {
+        display: block;
+    }
+}
+
+/* home media */
+
+@media screen and (max-width:992px) {
+    .home {
+        height: fit-content;
+    }
+
+    .home .container {
+        flex-direction: column-reverse;
+    }
+
+    .home .container .home-img {
+        width: 100%;
+    }
+
+    .home-text {
+        text-align: center;
+    }
+    .home-icon button{
+            border-top-left-radius: 40px;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .home-icon {
+        column-gap: 20px;
+    }
+
+    .home-icon .play-icon {
+        width: 55px;
+        height: 55px;
+    }
+
+    .home-icon .play-icon .box-icon {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* chef media */
+
+@media screen and (max-width:992px) {
+    .chef-cards {
+        row-gap: 10px;
+    }
+
+    .chef-cards .card {
+        width: 49%;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .chef-cards {
+        row-gap: 20px;
+        justify-content: center;
+    }
+
+    .chef-cards .card {
+        width: 85%;
+    }
+}
+
+/* gallery media */
+
+@media screen and (max-width:992px) {
+    .gallery .container .gallery-img {
+        display: grid;
+        grid-template-areas:
+            "child1 child2"
+            "child1 child2"
+            "child3 child2"
+            "child3 child2"
+            "child4 child2"
+            "child4 child5"
+            "child4 child5"
+            "child4 child6"
+            "child7 child6"
+            "child7 child6"
+            "child7 ."
+            "child7 ."
+        ;
+    }
+
+    .steak {
+        height: 90.5%;
+    }
+
+    .chicken {
+        height: 98%;
+    }
+
+    .kebab {
+        height: 99%;
+    }
+
+    .Frittata {
+        height: 99%;
+    }
+
+    .child1 {
+        grid-area: child1;
+    }
+
+    .child2 {
+        grid-area: child2;
+    }
+
+    .child3 {
+        grid-area: child3;
+    }
+
+    .child4 {
+        grid-area: child4;
+    }
+
+    .child5 {
+        grid-area: child5;
+    }
+
+    .child6 {
+        grid-area: child6;
+    }
+
+    .child7 {
+        grid-area: child7;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .gallery .container .gallery-img {
+        display: grid;
+        grid-template-areas:
+            "child1"
+            "child1"
+            "child3"
+            "child3"
+            "child4"
+            "child4"
+            "child4"
+            "child4"
+            "child7"
+            "child7"
+            "child7"
+            "child2"
+            "child2"
+            "child2"
+            "child2"
+            "child2"
+            "child5"
+            "child5"
+            "child6"
+            "child6"
+            "child6"
+        ;
+        row-gap: 20px;
+    }
+
+    .steak {
+        height: 100%;
+    }
+
+    .chicken {
+        height: 99%;
+    }
+
+    .kebab {
+        height: 99%;
+    }
+
+    .Frittata {
+        height: 100%;
+    }
+
+    .pizza {
+        height: 100%;
+    }
+
+    .levpizza {
+        height: 100%;
+    }
+
+    .child1 {
+        grid-area: child1;
+    }
+
+    .child2 {
+        grid-area: child2;
+    }
+
+    .child3 {
+        grid-area: child3;
+    }
+
+    .child4 {
+        grid-area: child4;
+    }
+
+    .child5 {
+        grid-area: child5;
+    }
+
+    .child6 {
+        grid-area: child6;
+    }
+
+    .child7 {
+        grid-area: child7;
+    }
+}
+
+/* contact media */
+
+@media screen and (max-width:768px) {
+    .contact .container .contact-card {
+        grid-template-areas:
+            "item1 item1"
+            "item2 item2"
+            "item3 item3"
+            "item4 item4"
+        ;
+    }
+}
+
+/* footer media */
+
+@media screen and (max-width:992px) {
+    .footer .container {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .about {
+        order: 1;
+        width: 50%;
+    }
+
+    .details {
+        order: 2;
+        width: 50%;
+    }
+
+    .subscribe {
+        order: 3;
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .footer .container {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .about {
+        order: 1;
+        width: 100%;
+    }
+
+    .details {
+        order: 3;
+        width: 100%;
+    }
+
+    .subscribe {
+        order: 2;
+        width: 100%;
+    }
+}
